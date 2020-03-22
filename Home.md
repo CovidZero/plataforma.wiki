@@ -14,6 +14,7 @@
 * Aurora Postgres
 * Redshift
 * S3
+* Fairgate ECS
 
 # Responsabilidades
 |Função        | Responsável |
