@@ -11,3 +11,8 @@
 * Vault
 
 
+# Responsabilidades
+|Função        | Responsável |
+|--------------|-------------|
+| Adm AWS      | @Thiago Fortunato, @Claick Oliveira e @Marcelo Toledo |
+
