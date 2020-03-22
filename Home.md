@@ -2,14 +2,18 @@
 
 ## Linguagens:
 * FrontEnd: Wordpress (site) + React with PWA (mobile)
-* Backend:  GoLang
+* Backend:  GoLang, Python
 ## CI/CD: 
 * GitHub -> CodePipeline -> CodeBuild -> CodeDeploy
 # IaaC
 * Terraform 
 * Ansible
-* Vault
+* AWS Secrets + Parameters
 
+# Infraestrutura
+* Aurora Postgres
+* Redshift
+* S3
 
 # Responsabilidades
 |Função        | Responsável |
