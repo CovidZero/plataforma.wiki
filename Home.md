@@ -14,7 +14,7 @@
 * Aurora Postgres
 * Redshift
 * S3
-* Fairgate ECS
+* Fairgate ECS (Utilizamos o Framework ASI)
 
 # Responsabilidades
 |Função        | Responsável |
