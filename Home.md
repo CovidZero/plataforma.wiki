@@ -18,7 +18,7 @@
 * Lambda
 
 # Arquitetura
-
+![](./CovidZero.jpg)
 
 # Responsabilidades
 |Função        | Responsável |
