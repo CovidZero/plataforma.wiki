@@ -15,6 +15,10 @@
 * Redshift
 * S3
 * Fairgate ECS (Utilizamos o Framework ASI)
+* Lambda
+
+# Arquitetura
+
 
 # Responsabilidades
 |Função        | Responsável |
